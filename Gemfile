@@ -11,7 +11,7 @@ gem "puma", ">= 5.0"
 # Vite.js integration for Rails [https://vite-ruby.netlify.app/]
 gem "vite_rails", "~> 3.0"
 # Inertia.js adapter for Rails [https://inertia-rails.dev/]
-gem "inertia_rails", "~> 3.15"
+gem "inertia_rails", "~> 3.18"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
 
