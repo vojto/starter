@@ -9,7 +9,7 @@ gem "pg", "~> 1.5"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Vite.js integration for Rails [https://vite-ruby.netlify.app/]
-gem "vite_rails", "~> 3.0"
+gem "vite_rails", "~> 3.10"
 # Inertia.js adapter for Rails [https://inertia-rails.dev/]
 gem "inertia_rails", "~> 3.15"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
